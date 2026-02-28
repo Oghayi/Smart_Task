@@ -1,5 +1,5 @@
-import { Router } from 'express';
-import { createTask, getTasks, updateTask, deleteTask } from '../controllers/tasks.controller.js';
+const { Router } = require("express");
+const { createTask, getTasks, updateTask, deleteTask } = require("../controllers/tasks.controller");
 
 const router = Router();
 

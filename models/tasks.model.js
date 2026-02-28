@@ -1,4 +1,5 @@
-import mongoose, { Schema } from "mongoose"
+const mongoose = require("mongoose");
+const Schema = mongoose.Schema;
 
 const taskSchema = new Schema({
     title: {
@@ -31,4 +32,5 @@ const taskSchema = new Schema({
     timestamps: true,
 })
 
-export const Task = mongoose.model("Task", taskSchema)
+export const Task = mongoose.model("Task", taskSchema);
+

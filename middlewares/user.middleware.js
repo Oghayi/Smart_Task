@@ -1,5 +1,5 @@
-import jwt from "jsonwebtoken";
-import User from "../models/user.model.js";
+const jwt = require("jsonwebtoken");
+const User = require("../models/user.model");
 
 const protect = async (req, res, next) => {
   let token;

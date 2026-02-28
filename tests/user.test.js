@@ -1,7 +1,7 @@
-import request from "supertest";
-import mongoose from "mongoose";
-import app from "../app.js";
-import User from "../models/user.model.js";
+const request = require("supertest");
+const mongoose = require("mongoose");
+const app = require("../app");
+const User = require("../models/user.model");
 
 beforeAll(async () => {
   await mongoose.connect(process.env.MONGO_URI);

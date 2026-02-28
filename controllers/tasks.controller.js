@@ -1,4 +1,4 @@
-import { Task } from "../models/tasks.model.js"
+const { Task } = require("../models/tasks.model");
 
 const createTask = async (req, res) => {
     try {

@@ -1,6 +1,6 @@
-import express from "express";
-import errorHandler from "./middlewares/error.middleware.js";
-import cors from "cors";
+const express = require("express");
+const errorHandler = require("./middlewares/error.middleware");
+const cors = require("cors");
 
 const app = express();
 
@@ -8,8 +8,8 @@ app.use(express.json());
 app.use(cors());
 app.use(errorHandler);
 
-import userRoutes from "./routes/user.route.js";
-import taskRoutes from "./routes/tasks.route.js";
+const userRoutes = require("./routes/user.route.js");
+const taskRoutes = require("./routes/tasks.route.js");
 
 app.use("/api/users", userRoutes);
 app.use("/api/tasks", taskRoutes);

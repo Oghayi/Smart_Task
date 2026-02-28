@@ -1,5 +1,5 @@
-import { User } from "../models/user.model.js";
-import generateToken from "../utils/generateToken.js";
+const User = require("../models/user.model");
+const generateToken = require("../utils/generateToken");
 
 const registerUser = async (req, res) => {
     

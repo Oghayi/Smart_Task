@@ -1,5 +1,5 @@
-import mongoose from "mongoose";
-import bcrypt from "bcryptjs";
+const mongoose = require("mongoose");
+const bcrypt = require("bcryptjs");
 
 const userSchema = new mongoose.Schema({
     name: {
@@ -36,3 +36,4 @@ userSchema.methods.matchPassword = async function (enteredPassword) {
 };
 
 export const User = mongoose.model('User', userSchema);
+

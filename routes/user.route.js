@@ -1,5 +1,5 @@
-import { Router } from "express"
-import { registerUser, loginUser, profile } from "../controllers/user.controller.js"
+const { Router } = require("express");
+const { registerUser, loginUser, profile } = require("../controllers/user.controller");
 
 const router = Router();
 

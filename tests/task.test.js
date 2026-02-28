@@ -1,8 +1,9 @@
-import request from "supertest";
-import mongoose from "mongoose";
-import app from "../app.js";
-import User from "../models/user.model.js";
-import Task from "../models/tasks.model.js";
+const request = require("supertest");
+const mongoose = require("mongoose");
+const app = require("../app");
+const User = require("../models/user.model");
+const Task = require("../models/task.model");
+
 
 let token;
 
